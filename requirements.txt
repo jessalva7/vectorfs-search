@@ -1,0 +1,4 @@
+elasticsearch<9
+sentence-transformers
+torch
+transformers
